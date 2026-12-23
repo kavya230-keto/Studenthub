@@ -1,0 +1,221 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f6fc;
+    color: #25263b;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    color: #6758d8;
+    margin-bottom: 45px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #777;
+    padding: 13px;
+    border-radius: 8px;
+}
+
+nav a:hover,
+nav a.active {
+    background: #efedff;
+    color: #6758d8;
+}
+
+#themeBtn {
+    margin-top: auto;
+    padding: 12px;
+    border: none;
+    background: #efedff;
+    color: #6758d8;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.main-content {
+    flex: 1;
+    padding: 35px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.subtitle {
+    color: #999;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+.profile {
+    background: #6758d8;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.welcome {
+    background: linear-gradient(120deg, #6758d8, #9385ed);
+    padding: 35px;
+    border-radius: 15px;
+    color: white;
+}
+
+.welcome h2 {
+    margin: 12px 0;
+    font-size: 27px;
+}
+
+.welcome span {
+    color: #eeeaff;
+    font-size: 14px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+}
+
+.stats .card h3 {
+    font-size: 13px;
+    color: #888;
+}
+
+.stats .card h2 {
+    margin-top: 15px;
+    color: #6758d8;
+    font-size: 28px;
+}
+
+.dashboard-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 18px;
+}
+
+.dashboard-content h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.dashboard-content p {
+    color: #888;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.motivation {
+    background: #fff8ed;
+}
+
+body.dark {
+    background: #191a2b;
+    color: white;
+}
+
+body.dark .sidebar,
+body.dark .card {
+    background: #282940;
+    color: white;
+}
+
+body.dark .motivation {
+    background: #38302b;
+}
+
+@media (max-width: 900px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .app {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    nav {
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    nav a {
+        white-space: nowrap;
+        font-size: 12px;
+    }
+
+    #themeBtn {
+        margin-top: 15px;
+    }
+
+    .main-content {
+        padding: 20px 14px;
+    }
+
+    .stats {
+        gap: 10px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+}

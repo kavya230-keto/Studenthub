@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub | Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <h2 class="logo">StudentHub</h2>
+
+            <nav>
+                <a href="#dashboard" class="active">Dashboard</a>
+                <a href="#tasks">My Tasks</a>
+                <a href="#planner">Study Planner</a>
+                <a href="#calculators">Calculators</a>
+                <a href="#expenses">Expenses</a>
+            </nav>
+
+            <button id="themeBtn">Toggle Dark Mode</button>
+        </aside>
+
+        <main class="main-content">
+
+            <header>
+                <div>
+                    <p class="subtitle">YOUR PERSONAL STUDY SPACE</p>
+                    <h1>Dashboard</h1>
+                </div>
+                <div class="profile">S</div>
+            </header>
+
+            <section class="welcome">
+                <div>
+                    <p>WELCOME BACK 👋</p>
+                    <h2>Make today productive!</h2>
+                    <span>Plan your work and achieve your goals.</span>
+                </div>
+            </section>
+
+            <section class="stats">
+
+                <div class="card">
+                    <h3>Completed Tasks</h3>
+                    <h2 id="completedStat">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Pending Tasks</h3>
+                    <h2 id="pendingStat">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Study Sessions</h3>
+                    <h2 id="sessionsStat">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Total Expenses</h3>
+                    <h2 id="expenseStat">₹0</h2>
+                </div>
+
+            </section>
+
+            <section class="dashboard-content">
+
+                <div class="card recent">
+                    <h2>Recent Tasks</h2>
+                    <div id="recentTasks">
+                        <p>No tasks added yet.</p>
+                    </div>
+                </div>
+
+                <div class="card motivation">
+                    <h2>Daily Motivation ✨</h2>
+                    <p>Progress, not perfection.</p>
+                    <p>Every small step counts towards your success.</p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
